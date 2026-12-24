@@ -1,19 +1,13 @@
-<h1 align="center">Hi 👋, I'm Joshua</h1>
-<h3 align="center">A Passionate Software Engineer</h3>
+<h1 align="center">Joshua Ubani-Wokoma</h1>
+<h3 align="center">Software Engineer</h3>
 
 ## Portfolio
 * [Portfolio](https://juwok.com)
 
 ### Featured Projects
-* [Space Shooters](https://github.com/JuszJo/space-shooters) — A simple space shooters game made in C++ using a mix of Entity Component Systems and OOP.
+* [Gomon](https://github.com/JuszJo/gomon) — Distributed API & uptime monitoring service.
 
-### Mini Projects
-
-* [Pathfinding Visualizer](https://JuszJo.github.io/graph)
-* [Snake](https://JuszJo.github.io/snake)
-* [Platformer](https://JuszJo.github.io/multi-room)
-
-- 👨‍💻 All of my projects are available at [https://github.com/JuszJo](https://github.com/JuszJo)
+* [Space Shooters](https://github.com/JuszJo/space-shooters) — Simple space shooters game made in C++ with OpenGL, using a mix of Entity Component Systems and OOP.
 
 - 📫 How to reach me **joshubaniwokoma@gmail.com**
 
