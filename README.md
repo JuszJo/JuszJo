@@ -7,7 +7,7 @@
 ### Featured Projects
 * [Gomon](https://github.com/JuszJo/gomon) — Distributed API & uptime monitoring service.
 
-* [Space Shooters](https://github.com/JuszJo/space-shooters) — Simple space shooters game made in C++ with OpenGL, using a mix of Entity Component Systems and OOP.
+* [Space Shooters](https://github.com/JuszJo/space-shooters) — Simple space shooters game made in C++ with OpenGL, using a mix of Entity Component Systems & OOP.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
