@@ -9,14 +9,13 @@
 
 * [Space Shooters](https://github.com/JuszJo/space-shooters) — Simple space shooters game made in C++ with OpenGL, using a mix of Entity Component Systems and OOP.
 
-- 📫 How to reach me **joshubaniwokoma@gmail.com**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/jo_codes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jo_codes" height="30" width="40" /></a>
 </p>
 <a href="https://www.linkedin.com/in/joshua-ubani-wokoma-560098227/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jo_codes" height="30" width="40" /></a>
 </p>
+- 📫 How to reach me **joshubaniwokoma@gmail.com**
 
 
 <h3 align="left">Languages and Tools:</h3>
